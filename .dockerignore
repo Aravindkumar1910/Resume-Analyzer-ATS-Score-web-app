@@ -1,0 +1,89 @@
+# © 2025 Aravindkumar. All Rights Reserved.
+# Unauthorized copying, modification, or distribution is prohibited.
+
+###########################
+# Python cache
+###########################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+###########################
+# Virtual environments
+###########################
+venv/
+env/
+ENV/
+.venv/
+
+###########################
+# OS & Editor files
+###########################
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+
+###########################
+# Logs / Runtime
+###########################
+*.log
+*.pid
+instance/
+
+###########################
+# Uploaded PDF resumes
+###########################
+uploads/
+!uploads/.gitkeep
+
+###########################
+# Generated PDF Reports
+###########################
+reports/
+!reports/.gitkeep
+
+###########################
+# Local environment files
+###########################
+.env
+*.env
+.env.*
+
+###########################
+# Build artifacts
+###########################
+build/
+dist/
+*.egg-info/
+.eggs/
+
+###########################
+# IDE configs
+###########################
+.vscode/
+.idea/
+
+###########################
+# Documentation cache
+###########################
+site/
+docs/_build/
+
+###########################
+# Tesseract / Poppler binaries 
+# (These should be installed inside Docker manually)
+###########################
+/usr/share/tesseract-ocr/
+/usr/local/share/tessdata/
+/poppler/
+
+###########################
+# Anything else unnecessary
+###########################
+*.bak
+*.old
+tmp/
+temp/

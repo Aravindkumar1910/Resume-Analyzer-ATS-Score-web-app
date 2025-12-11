@@ -1,0 +1,65 @@
+/* © 2025 Aravindkumar. All Rights Reserved.
+   This project, its source code, and all generated files are owned exclusively by Aravindkumar.
+   Unauthorized copying, modification, distribution, or use is strictly prohibited. */
+
+:root{
+  --bg: #0f172a;
+  --card: #0b1220;
+  --accent: #00b4d8;
+  --muted: #94a3b8;
+  --text: #e6eef8;
+}
+
+*{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;}
+
+body{
+  background: linear-gradient(180deg,#071129 0%, #081026 100%);
+  color:var(--text);
+  margin:0;
+  min-height:100vh;
+  padding:32px;
+}
+
+.container{
+  max-width:920px;
+  margin:0 auto;
+}
+
+h1{margin:0 0 16px;font-size:28px}
+.card{
+  background:rgba(255,255,255,0.03);
+  border-radius:12px;
+  padding:18px;
+  margin-top:12px;
+  box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+}
+
+label{display:block;margin-top:8px;color:var(--muted);font-size:14px}
+textarea, input[type="file"]{
+  width:100%;
+  margin-top:8px;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.06);
+  background:rgba(0,0,0,0.2);
+  color:var(--text);
+}
+
+button{
+  margin-top:12px;
+  padding:10px 14px;
+  border-radius:8px;
+  border:0;
+  cursor:pointer;
+  background:linear-gradient(90deg,var(--accent),#0077b6);
+  color:#00121a;
+  font-weight:600;
+}
+
+.hidden{display:none}
+#error{color:#ffdede;background:#3e0b0b}
+#scoreBox{font-size:18px;margin-bottom:8px}
+#breakdown{margin-top:8px;color:var(--muted)}
+#contacts div{margin-bottom:6px}
+#details div{margin-top:8px;color:var(--muted)}
+#suggestions li{margin:6px 0}

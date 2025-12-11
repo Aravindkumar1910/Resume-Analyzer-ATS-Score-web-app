@@ -1,0 +1,72 @@
+<!-- © 2025 Aravindkumar. All Rights Reserved.
+     Unauthorized copying, modification, distribution, or use is strictly prohibited. -->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body style="display:flex; flex-direction:column; min-height:100vh;">
+
+  <div class="container" style="max-width:1000px; margin-top:24px; flex:1;">
+    <h2>Admin Dashboard</h2>
+
+    <div style="margin-top:8px">
+      <a href="/admin/logout">Logout</a>
+    </div>
+
+    <div class="card" style="margin-top:12px">
+      <h3>Generated Reports</h3>
+
+      {% if reports %}
+      <table style="width:100%;border-collapse:collapse">
+        <thead>
+          <tr>
+            <th style="text-align:left">Filename</th>
+            <th>Size (KB)</th>
+            <th>Modified</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {% for r in reports %}
+          <tr>
+            <td>{{ r.filename }}</td>
+            <td style="text-align:center">{{ r.size_kb }}</td>
+            <td style="text-align:center">{{ r.modified }}</td>
+            <td style="text-align:center">
+              <a href="{{ r.url }}">Download</a>
+              <form method="post" action="/admin/delete/{{ r.filename }}" style="display:inline">
+                <button type="submit" style="margin-left:8px">Delete</button>
+              </form>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <div>No reports found.</div>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- ★ Always-visible Footer (Full Width) ★ -->
+  <footer style="
+    width: 100%;
+    padding: 18px 0;
+    text-align: center;
+    color: #e2e8f0;
+    background: rgba(255,255,255,0.05);
+    font-size: 15px;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+    border-top: 1px solid rgba(255,255,255,0.15);
+  ">
+    © 2025 Aravindkumar. All Rights Reserved.
+  </footer>
+
+</body>
+</html>

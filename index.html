@@ -1,0 +1,58 @@
+<!-- © 2025 Aravindkumar. All Rights Reserved.
+     This project, its source code, and all generated files are owned exclusively by Aravindkumar.
+     Unauthorized copying, modification, distribution, or use is strictly prohibited. -->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Resume Analyzer + ATS Score</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Analyzer &amp; ATS Score</h1>
+
+    <div class="card">
+      <label for="job_desc">Paste Job Description (required)</label>
+      <textarea id="job_desc" placeholder="Copy the job description here..." rows="8"></textarea>
+
+      <label for="resume">Upload Resume (PDF)</label>
+      <input id="resume" type="file" accept="application/pdf" />
+
+      <button id="analyzeBtn">Analyze Resume</button>
+    </div>
+
+    <div id="result" class="card hidden">
+      <h2>Analysis Result</h2>
+      <div id="scoreBox">
+        <div>ATS Score: <span id="scoreVal"></span>/100</div>
+        <div id="breakdown"></div>
+      </div>
+
+      <div id="contacts">
+        <h3>Contacts</h3>
+        <div id="emails"></div>
+        <div id="phones"></div>
+      </div>
+
+      <div id="details">
+        <h3>Matches & Suggestions</h3>
+        <div id="matchedKeywords"></div>
+        <div id="matchedSkills"></div>
+        <div id="topSkills"></div>
+        <div id="yearsExp"></div>
+        <div id="education"></div>
+
+        <h4>Suggestions</h4>
+        <ul id="suggestions"></ul>
+      </div>
+    </div>
+
+    <div id="error" class="card error hidden"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

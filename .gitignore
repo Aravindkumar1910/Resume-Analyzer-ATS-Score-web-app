@@ -1,0 +1,95 @@
+# © 2025 Aravindkumar. All Rights Reserved.
+# Unauthorized copying, modification, or distribution is prohibited.
+
+##############################
+# Python Cache & Bytecode
+##############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+##############################
+# Virtual Environment
+##############################
+venv/
+env/
+ENV/
+.venv/
+
+##############################
+# OS / Editor Files
+##############################
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+##############################
+# Flask / Runtime
+##############################
+instance/
+*.log
+*.pid
+
+##############################
+# Uploaded Files
+##############################
+uploads/
+!uploads/.gitkeep
+
+##############################
+# Generated PDF Reports
+##############################
+reports/
+!reports/.gitkeep
+
+##############################
+# Environment Variables
+##############################
+.env
+*.env
+.env.*
+.envrc
+
+##############################
+# PyCharm / VSCode
+##############################
+.vscode/
+.idea/
+
+##############################
+# Distribution / Packaging
+##############################
+*.egg-info/
+dist/
+build/
+.eggs/
+
+##############################
+# Pip Cache
+##############################
+pip-wheel-metadata/
+pip-selfcheck.json
+
+##############################
+# Jupyter Notebook junk
+##############################
+.ipynb_checkpoints/
+
+##############################
+# Temp files
+##############################
+tmp/
+temp/
+*.bak
+*.old
+
+##############################
+# Compiled assets
+##############################
+*.min.js
+*.min.css
